@@ -4,11 +4,11 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "dev:server": "cd server && npm start",
-    "dev:all": "concurrently \"npm run dev\" \"npm run dev:server\"",
+    "dev": "node init && vite",
+    "dev:server": "node init && cd server && npm start",
+    "dev:all": "node init && concurrently \"npm run dev\" \"npm run dev:server\"",
     "compress": "node scripts/compress-images.mjs",
-    "build": "npm run compress && vite build",
+    "build": "node init && npm run compress && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
     "seed": "cd server && npm run seed"
